@@ -90,34 +90,34 @@ const projects: Project[] = [
       'Snappy vertical promo video optimized for TikTok, Instagram Reels, and YouTube Shorts with rhythm-matched pacing and modern color grading.',
   },
   {
-    id: 'travel-iceland',
-    title: 'Travel Vlog – Iceland',
+    id: 'chris-short-video',
+    title: 'Chris Short Edit',
+    category: 'Short Videos',
+    tags: 'Short Videos • Social Media / Reels',
+    image: '/images/project-chris-short.jpg',
+    videoUrl: '/videos/chris-short-video.mp4',
+    description:
+      'Fast-paced, modern short-form cut built for maximum engagement, high retention, and dynamic pacing.',
+  },
+  {
+    id: 'mesob-final',
+    title: 'Mesob Project',
+    category: 'Short Videos',
+    tags: 'Short Videos • Cinematic / Promo',
+    image: '/images/project-mesob-final.jpg',
+    videoUrl: '/videos/mesob-final-compressed.mp4',
+    description:
+      'Cinematic vertical promo reel highlighting seamless transitions, detailed color grading, and engaging storytelling.',
+  },
+  {
+    id: 'final-long-video',
+    title: 'Featured Project Edit',
     category: 'Long Videos',
-    tags: 'Long Videos • Travel',
-    image: '/images/project-iceland.jpg',
-    videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1',
+    tags: 'Long Videos • YouTube / Narrative',
+    image: '/images/project-final-compressed.jpg',
+    videoUrl: '/videos/finall-compressed.mp4',
     description:
-      'A cinematic exploration through the rugged landscapes of Iceland featuring rhythm-driven pacing, custom sound design, and color-graded glaciers.',
-  },
-  {
-    id: 'car-commercial',
-    title: 'Car Commercial',
-    category: 'Short Videos',
-    tags: 'Short Videos • Brand',
-    image: '/images/project-car.jpg',
-    videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1',
-    description:
-      'High-octane commercial edit for an automotive brand with speed ramping, dynamic motion tracking, and punchy engine sound design.',
-  },
-  {
-    id: 'music-video',
-    title: 'Music Video',
-    category: 'Short Videos',
-    tags: 'Short Videos • Creative',
-    image: '/images/project-music.jpg',
-    videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1',
-    description:
-      'Atmospheric neon-lit music video featuring stylized beat-matched cuts, glitch transitions, and vibrant magenta and cyan color treatments.',
+      'Long-form YouTube edit featuring clean motion graphics, retention-focused pacing, crisp audio mixing, and color grading.',
   },
   {
     id: 'wedding-film',
@@ -504,7 +504,7 @@ export default function Home() {
               </div>
 
               <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-                I&apos;m a passionate video editor with 5+ years of experience, turning ideas into engaging visual stories.
+                I&apos;m a passionate video editor with 3+ years of experience, turning ideas into engaging visual stories.
                 I specialize in cinematic editing, color grading and motion graphics. My goal is to create videos that
                 not only look great but also make an emotional impact.
               </p>
@@ -516,7 +516,7 @@ export default function Home() {
                     <Video className="w-5 h-5" />
                   </div>
                   <div>
-                    <div className="text-lg font-black text-slate-900 leading-none">5+</div>
+                    <div className="text-lg font-black text-slate-900 leading-none">3+</div>
                     <div className="text-[10px] sm:text-[11px] font-medium text-slate-500 mt-1 leading-tight">
                       Years Experience
                     </div>
@@ -1026,7 +1026,7 @@ export default function Home() {
               <div className="p-4 bg-[#0e1118] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
                 <p className="text-xs text-neutral-300 leading-relaxed">
                   {showreelModalOpen
-                    ? 'Showcasing 5+ years of commercial, narrative, and social media edits using Premiere Pro, After Effects, and DaVinci Resolve.'
+                    ? 'Showcasing 3+ years of commercial, narrative, and social media edits using Premiere Pro, After Effects, and DaVinci Resolve.'
                     : selectedVideo?.description}
                 </p>
 
