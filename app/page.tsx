@@ -504,7 +504,7 @@ export default function Home() {
               </div>
 
               <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-                I&apos;m a passionate video editor with 3+ years of experience, turning ideas into engaging visual stories.
+                I&apos;m a passionate video editor with 2+ years of experience, turning ideas into engaging visual stories.
                 I specialize in cinematic editing, color grading and motion graphics. My goal is to create videos that
                 not only look great but also make an emotional impact.
               </p>
@@ -516,7 +516,7 @@ export default function Home() {
                     <Video className="w-5 h-5" />
                   </div>
                   <div>
-                    <div className="text-lg font-black text-slate-900 leading-none">3+</div>
+                    <div className="text-lg font-black text-slate-900 leading-none">2+</div>
                     <div className="text-[10px] sm:text-[11px] font-medium text-slate-500 mt-1 leading-tight">
                       Years Experience
                     </div>
@@ -556,7 +556,6 @@ export default function Home() {
               {[
                 { name: 'Adobe Premiere Pro', level: 95 },
                 { name: 'After Effects', level: 85 },
-                { name: 'DaVinci Resolve', level: 80 },
                 { name: 'Motion Graphics', level: 75 },
                 { name: 'Color Grading', level: 90 },
               ].map((skill) => (
@@ -1026,7 +1025,7 @@ export default function Home() {
               <div className="p-4 bg-[#0e1118] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
                 <p className="text-xs text-neutral-300 leading-relaxed">
                   {showreelModalOpen
-                    ? 'Showcasing 3+ years of commercial, narrative, and social media edits using Premiere Pro, After Effects, and DaVinci Resolve.'
+                    ? 'Showcasing 2+ years of commercial, narrative, and social media edits using Premiere Pro and After Effects.'
                     : selectedVideo?.description}
                 </p>
 
